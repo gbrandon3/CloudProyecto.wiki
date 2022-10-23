@@ -9,3 +9,7 @@
 # Postman
 ## Documentacion
 [Documentacion](https://documenter.getpostman.com/view/14785655/2s84DoT3nA)
+# Consideraciones
+# Pruebas
+## Escenario 1
+## Escenario 2
