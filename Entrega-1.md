@@ -8,7 +8,9 @@
 
 # Postman
 ## Coleccion
-[Coleccion](https://planetary-rocket-241071.postman.co/workspace/New-Team-Workspace~8f71381c-7dcf-4288-8ab0-df237a9bdf06/collection/14785655-c4ffdfe5-65fe-46d3-842e-eaddaaf765e2?action=share&creator=24011815)
+Cambiar localhost por la ruta donde se ejecuta la aplicacion
+Al ejecutar la tarea de create task se dbe subir el archivo nuevamente
+[Collecion](https://github.com/gbrandon3/CloudProyecto/files/9857149/Cloud.postman_collection.zip)
 ## Documentacion
 [Documentacion](https://documenter.getpostman.com/view/14785655/2s84DoT3nA)
 <br>
