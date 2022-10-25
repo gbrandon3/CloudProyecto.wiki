@@ -7,6 +7,8 @@
 ![image](https://user-images.githubusercontent.com/98716277/197681887-2c205d07-7c4e-48c5-8ae8-5bc077e97988.png)
 
 # Postman
+## Coleccion
+[Coleccion](https://planetary-rocket-241071.postman.co/workspace/New-Team-Workspace~8f71381c-7dcf-4288-8ab0-df237a9bdf06/collection/14785655-c4ffdfe5-65fe-46d3-842e-eaddaaf765e2?action=share&creator=24011815)
 ## Documentacion
 [Documentacion](https://documenter.getpostman.com/view/14785655/2s84DoT3nA)
 <br>
