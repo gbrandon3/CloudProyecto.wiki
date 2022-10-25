@@ -13,7 +13,7 @@
 * La aplicacion se debe correr en una maquina virtual con unbuntu
 * Postgres debe correr en la maquina host para tener mejor rendimiento
 * La version de python debe ser la 3.8
-* Instalar ffmpeg
+* Instalar ffmpeg para poder realizar la conversion de archivos
 
     apt-get install ffmpeg libavcodec-extra
 # Pruebas
