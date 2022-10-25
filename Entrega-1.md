@@ -10,6 +10,9 @@
 ## Documentacion
 [Documentacion](https://documenter.getpostman.com/view/14785655/2s84DoT3nA)
 # Consideraciones
+* La aplicacion se puede correr en una maquina virtual con unbuntu, pero debe tener instalada python version 3.8
+* Postgres debe correr en la maquina host para tener mejor rendimiento
+
 # Pruebas
 | ID    | DESCRIPCION                                                                                    | CRITERIOS DE ACEPTACIÓN                                                                                                                                                             |
 |-------|------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
