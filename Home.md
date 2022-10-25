@@ -1,6 +1,6 @@
 ## Proyecto Cloud
 
-### Integrantes grupo 29
+### Integrantes Grupo 29
 | Nombre                        | Correo                                                            |
 | ----------------------------- | ----------------------------------------------------------------- |
 | Óscar Fernando Álvarez        | o.alvareze@uniandes.edu.co                                        |
