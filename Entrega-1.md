@@ -4,7 +4,7 @@
 ## Diagrama de componentes
 ![image](https://user-images.githubusercontent.com/98716277/197428872-cdfc027b-4fed-43d6-8ff2-07b244c3f5fb.png)
 ## Diagrama de despliegue
-![image](https://user-images.githubusercontent.com/98716277/197428902-1c7199ae-efa3-42de-bac8-b54896db5c08.png)
+![image](https://user-images.githubusercontent.com/98716277/197681887-2c205d07-7c4e-48c5-8ae8-5bc077e97988.png)
 
 # Postman
 ## Documentacion
