@@ -28,3 +28,11 @@
 | ------ | --------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------- |
 | F001  | Crear tarea          | Positivo                             | Como usuario quiero crear una tarea |
 ## Escenario 2
+
+## Pruebas
+![1 Pruebas](https://user-images.githubusercontent.com/98714523/197664144-e673a428-5aea-4f24-835c-a12db59dbcf3.png)
+![2 Pruebas](https://user-images.githubusercontent.com/98714523/197664156-49529ed1-28ec-44b2-806b-eacace3b86aa.png)
+![3 Pruebas](https://user-images.githubusercontent.com/98714523/197664167-c732efe8-22e0-49b5-b9b9-ce6d5d89e8cb.png)
+![4 Pruebas](https://user-images.githubusercontent.com/98714523/197664174-82b9c0ab-c213-4a50-9e0a-d601fa9c30af.png)
+![5 Pruebas](https://user-images.githubusercontent.com/98714523/197664185-50f9f0ce-1a00-438a-9596-68c36309e3fc.png)
+![7 Pruebas](https://user-images.githubusercontent.com/98714523/197664196-a932fa3b-09fb-4b21-90c6-a9bd099b5645.png)
