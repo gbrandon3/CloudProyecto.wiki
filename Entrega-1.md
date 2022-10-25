@@ -28,8 +28,8 @@
 # Pruebas
 [Pruebas jmeter.zip](https://github.com/gbrandon3/CloudProyecto/files/9857166/Pruebas.jmeter.zip)
 
-# D
+# Documento
 [Proyecto1entrega1-ArquitecturaConclusiones yConsideraciones .pdf](https://github.com/gbrandon3/CloudProyecto/files/9857197/Proyecto1entrega1-ArquitecturaConclusiones.yConsideraciones.pdf)
-ocumento
+
 
 
