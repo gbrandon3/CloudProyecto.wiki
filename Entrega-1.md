@@ -8,8 +8,8 @@
 
 # Postman
 ## Coleccion
-Cambiar localhost por la ruta donde se ejecuta la aplicacion
-Al ejecutar la tarea de create task se dbe subir el archivo nuevamente
+* Cambiar localhost por la ruta donde se ejecuta la aplicacion
+* Al ejecutar la tarea de create task se dbe subir el archivo nuevamente
 [Collecion](https://github.com/gbrandon3/CloudProyecto/files/9857149/Cloud.postman_collection.zip)
 ## Documentacion
 [Documentacion](https://documenter.getpostman.com/view/14785655/2s84DoT3nA)
