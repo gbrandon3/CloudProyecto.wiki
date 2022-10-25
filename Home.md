@@ -1,6 +1,6 @@
 ## Proyecto - Sistema Conversión Cloud - Entorno Tradicional
 
-### Integrantes Grupo 29
+### Grupo 29-Integrantes 
 | Nombre                        | Correo                                                            |
 | ----------------------------- | ----------------------------------------------------------------- |
 | Óscar Fernando Álvarez        | o.alvareze@uniandes.edu.co                                        |
