@@ -26,6 +26,9 @@
 
     apt-get install ffmpeg libavcodec-extra
 # Pruebas
+[Pruebas jmeter.zip](https://github.com/gbrandon3/CloudProyecto/files/9857166/Pruebas.jmeter.zip)
+
+![image](https://user-images.githubusercontent.com/98716277/197684589-57edf925-899b-4d9d-9002-58dfb7f5728e.png)
 
 ![1 Pruebas](https://user-images.githubusercontent.com/98714523/197664144-e673a428-5aea-4f24-835c-a12db59dbcf3.png)
 ![2 Pruebas](https://user-images.githubusercontent.com/98714523/197664156-49529ed1-28ec-44b2-806b-eacace3b86aa.png)
