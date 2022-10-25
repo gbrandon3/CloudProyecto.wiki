@@ -11,7 +11,8 @@
 [Documentacion](https://documenter.getpostman.com/view/14785655/2s84DoT3nA)
 <br>
 [Escenarios de pruebas endpoint.pdf](https://github.com/gbrandon3/CloudProyecto/files/9856929/Escenarios.de.pruebas.endpoint.pdf)
-
+# Ejecucion
+[Ejecucion](https://uniandes-my.sharepoint.com/:v:/g/personal/b_gonzalezp_uniandes_edu_co/EYO74nxOpV1Ei1BqeVQe4JQB_ij0xpc5eYNE1kD4jOLHCA?e=5FpHL7)
 # Consideraciones
 * La aplicacion se debe correr en una maquina virtual con unbuntu
 * Postgres debe correr en la maquina host para tener mejor rendimiento
