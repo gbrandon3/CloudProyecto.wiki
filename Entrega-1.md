@@ -10,9 +10,12 @@
 ## Documentacion
 [Documentacion](https://documenter.getpostman.com/view/14785655/2s84DoT3nA)
 # Consideraciones
-* La aplicacion se puede correr en una maquina virtual con unbuntu, pero debe tener instalada python version 3.8
+* La aplicacion se debe correr en una maquina virtual con unbuntu
 * Postgres debe correr en la maquina host para tener mejor rendimiento
+* La version de python debe ser la 3.8
+* Instalar ffmpeg
 
+    apt-get install ffmpeg libavcodec-extra
 # Pruebas
 | ID    | DESCRIPCION                                                                                    | CRITERIOS DE ACEPTACIÓN                                                                                                                                                             |
 |-------|------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
