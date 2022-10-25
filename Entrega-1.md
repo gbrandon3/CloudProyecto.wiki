@@ -12,7 +12,7 @@
 # Consideraciones
 * La aplicacion se debe correr en una maquina virtual con unbuntu
 * Postgres debe correr en la maquina host para tener mejor rendimiento
-* Se puede modifcar la variable SQLALCHEMY_DATABASE_URI en el archivo app_settings.py para la conexion de la base de datos postgres
+* Se puede modifcar la variable SQLALCHEMY_DATABASE_URI en el archivo app_settings.py para la conexion de la base de datos postgres, por defecto esta tiene como usuario:postgres y contraseña:postgres corriendo en el puerto 5432
 * La version de python debe ser la 3.8
 * Instalar ffmpeg para poder realizar la conversion de archivos
 
