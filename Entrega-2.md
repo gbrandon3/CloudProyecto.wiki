@@ -9,6 +9,7 @@
 ![image](https://user-images.githubusercontent.com/98714523/199145294-f999c54e-5342-4239-b756-419fd12b83d7.png)
 
 ## Documentación
+[Escenario y Pruebas de Estres API REST y Batch - copia.pdf](https://github.com/gbrandon3/CloudProyecto/files/9906969/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.-.copia.pdf)
 
 ## Ejecucion
 https://uniandes-my.sharepoint.com/:v:/g/personal/b_gonzalezp_uniandes_edu_co/EdqGHh3omGRNurrXN42SBa4BFRBmH8QA7WKzaxRUi5z3sg?e=ddxeQs
