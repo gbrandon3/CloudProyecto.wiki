@@ -2,6 +2,7 @@
 ## Diagrama de clases
 ![image](https://user-images.githubusercontent.com/98716277/199139782-03f4c282-190d-4b7f-878d-b6242987214f.png)
 ## Diagrama de componentes
+![image](https://user-images.githubusercontent.com/98716277/199159647-dc0525f0-068e-43d8-af58-60b631e9df40.png)
 
 ## Modelo de despliegue
 
