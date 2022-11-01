@@ -20,6 +20,7 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/b_gonzalezp_uniandes_edu_co/Ed
 <br>
 [Escenarios de pruebas endpoint.pdf](https://github.com/gbrandon3/CloudProyecto/files/9856929/Escenarios.de.pruebas.endpoint.pdf)
 
+# Consideraciones
 *  Se utilizo el despliegue con maquinas virtuales de gcp
 *  Se utilizo ngnix como server con 4 workers 
 *  Se utilizo nfs para el guardar y modifcar los archivos
