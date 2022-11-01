@@ -11,9 +11,9 @@
 
 ## Consideraciones
 
-##Limitaciones de despliegue	
+## Limitaciones de despliegue	
 
-##Comparación de los resultados de las pruebas de capacidad
+## Comparación de los resultados de las pruebas de capacidad
 
 
 
