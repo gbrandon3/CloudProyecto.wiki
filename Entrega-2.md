@@ -7,13 +7,7 @@
 
 ![image](https://user-images.githubusercontent.com/98714523/199145294-f999c54e-5342-4239-b756-419fd12b83d7.png)
 
-## Escenario 
-
-## Consideraciones
-
-## Limitaciones de despliegue	
-
-## Comparación de los resultados de las pruebas de capacidad
+## Documentación
 
 
 
