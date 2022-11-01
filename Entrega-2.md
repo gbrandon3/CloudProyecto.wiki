@@ -13,6 +13,8 @@
 ## Ejecucion
 https://uniandes-my.sharepoint.com/:v:/g/personal/b_gonzalezp_uniandes_edu_co/EdqGHh3omGRNurrXN42SBa4BFRBmH8QA7WKzaxRUi5z3sg?e=ddxeQs
 
+# Postman 
+[Cloud.postman_collection (2).zip](https://github.com/gbrandon3/CloudProyecto/files/9906926/Cloud.postman_collection.2.zip)
 
 # Consideraciones
 *  Se utilizo el despliegue con maquinas virtuales de gcp
