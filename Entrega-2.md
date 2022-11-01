@@ -15,7 +15,9 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/b_gonzalezp_uniandes_edu_co/Ed
 
 # Postman 
 [Cloud.postman_collection (2).zip](https://github.com/gbrandon3/CloudProyecto/files/9906926/Cloud.postman_collection.2.zip)
-
+[Documentacion](https://documenter.getpostman.com/view/14785655/2s84DoT3nA)
+<br>
+[Escenarios de pruebas endpoint.pdf](https://github.com/gbrandon3/CloudProyecto/files/9856929/Escenarios.de.pruebas.endpoint.pdf)
 # Consideraciones
 *  Se utilizo el despliegue con maquinas virtuales de gcp
 *  Se utilizo ngnix como server con 4 workers 
