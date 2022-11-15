@@ -7,7 +7,7 @@
 
 
 ## Documentación
-[Escenario y Pruebas de Estres API REST y Batch - copia.pdf]
+[Escenario y Pruebas de Estres API REST y Batch - copia.pdf]Arquitectura, conclusiones y consideraciones.pdf
 
 ## Ejecución
 https://uniandes-my.sharepoint.com/:v:/g/personal/b_gonzalezp_uniandes_edu_co/EZtspLHysd5Nrlntzp4Rr00BQnK_mkg6dcFAS68x3VOVDA?e=T4r2OF
