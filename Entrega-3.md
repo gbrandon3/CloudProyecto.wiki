@@ -19,9 +19,11 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/b_gonzalezp_uniandes_edu_co/Ed
 [Escenarios de pruebas endpoint.pdf](https://github.com/gbrandon3/CloudProyecto/files/9856929/Escenarios.de.pruebas.endpoint.pdf)
 
 # Consideraciones
-*  Se utilizo el despliegue con maquinas virtuales de gcp
-*  Se utilizo ngnix como server con 4 workers 
-*  Se utilizo nfs para el guardar y modifcar los archivos
+*  Se utilizo el despliegue con maquinas virtuales de GCP.
+*  Se utilizo un balanceador de carga.
+*  Se utilizo una política de auto escalamiento al llegar una instancia a un 80% de utilización.
+*  Se utilizo ngnix como server con 4 workers. 
+*  Se utilizo un Cloud Storage para el guardar y modificar los archivos.
 
 # Pruebas
 [ConvertAudio (1).zip](https://github.com/gbrandon3/CloudProyecto/files/9906956/ConvertAudio.1.zip)
