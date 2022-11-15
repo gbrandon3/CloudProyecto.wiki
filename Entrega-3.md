@@ -2,14 +2,14 @@
 ## Diagrama de clases
 ![image](https://user-images.githubusercontent.com/98716277/199139782-03f4c282-190d-4b7f-878d-b6242987214f.png)
 ## Diagrama de componentes
-![image](https://user-images.githubusercontent.com/98716277/199159647-dc0525f0-068e-43d8-af58-60b631e9df40.png)
+
 
 ## Modelo de despliegue
 
-![image](https://user-images.githubusercontent.com/98714523/199145294-f999c54e-5342-4239-b756-419fd12b83d7.png)
+
 
 ## Documentación
-[Escenario y Pruebas de Estres API REST y Batch - copia.pdf](https://github.com/gbrandon3/CloudProyecto/files/9906969/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.-.copia.pdf)
+[Escenario y Pruebas de Estres API REST y Batch - copia.pdf]
 
 ## Ejecucion
 https://uniandes-my.sharepoint.com/:v:/g/personal/b_gonzalezp_uniandes_edu_co/EdqGHh3omGRNurrXN42SBa4BFRBmH8QA7WKzaxRUi5z3sg?e=ddxeQs
