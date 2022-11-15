@@ -1,17 +1,15 @@
 # Arquitectura
 ## Diagrama de clases
 ![image](https://user-images.githubusercontent.com/98716277/199139782-03f4c282-190d-4b7f-878d-b6242987214f.png)
-## Diagrama de componentes
-![image (1)](https://user-images.githubusercontent.com/98661801/201813000-1585d545-d0fa-49d8-9417-4be547efe6d9.png)
-
 ## Modelo de despliegue
+![image (1)](https://user-images.githubusercontent.com/98661801/201813000-1585d545-d0fa-49d8-9417-4be547efe6d9.png)
 
 
 
 ## Documentación
 [Escenario y Pruebas de Estres API REST y Batch - copia.pdf]
 
-## Ejecucion
+## Ejecución
 https://uniandes-my.sharepoint.com/:v:/g/personal/b_gonzalezp_uniandes_edu_co/EdqGHh3omGRNurrXN42SBa4BFRBmH8QA7WKzaxRUi5z3sg?e=ddxeQs
 
 # Postman 
