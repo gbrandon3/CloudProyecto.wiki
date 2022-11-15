@@ -24,6 +24,8 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/b_gonzalezp_uniandes_edu_co/Ed
 *  Se utilizo una política de auto escalamiento al llegar una instancia a un 80% de utilización.
 *  Se utilizo ngnix como server con 4 workers. 
 *  Se utilizo un Cloud Storage para el guardar y modificar los archivos.
+*  Se utiliza la herramienta Rabbit MQ, la cual realiza el encolamiento de las peticiones para las conversiones de archivos.
+*  Se utiliza un servicio de monitoreo (Cloud Monitoring).
 
 # Pruebas
 [ConvertAudio (1).zip](https://github.com/gbrandon3/CloudProyecto/files/9906956/ConvertAudio.1.zip)
