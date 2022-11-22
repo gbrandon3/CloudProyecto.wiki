@@ -1,5 +1,5 @@
 # Documentacion
-[Escenario y Pruebas de Estres API REST y Batch - Entrega4.pdf](https://github.com/gbrandon3/CloudProyecto/files/10063584/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.-.Entrega4.pdf)
+
 # Ejecucion
 https://uniandes-my.sharepoint.com/:v:/g/personal/b_gonzalezp_uniandes_edu_co/Eegd0MHqhmNDqJlYYpDkmCcBMpFgZcc7DymwB8NnA0k_xA?e=5UlulL
 # Consideraciones
