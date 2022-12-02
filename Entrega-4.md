@@ -14,6 +14,7 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/b_gonzalezp_uniandes_edu_co/Ee
 * Se utilizo un Cloud Storage para el guardar y modificar los archivos.
 * Se utiliza el servicio de pub/sub para el encolamiento de mensajes
 <br>
-[Cloud.postman_collection.zip](https://github.com/gbrandon3/CloudProyecto/files/10143119/Cloud.postman_collection.zip)
 
+[Coleccion](https://github.com/gbrandon3/CloudProyecto/files/10143121/Cloud.postman_collection.zip)
+<br>
 [escenarios.zip](https://github.com/gbrandon3/CloudProyecto/files/10063629/escenarios.zip)
