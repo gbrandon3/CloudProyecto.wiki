@@ -1,1 +1,13 @@
-e
+# Arquitectura
+# Modelo de despliegue
+![Diagrama en blanco - Página 2 (1)](https://user-images.githubusercontent.com/98716277/205744959-6ff27e37-6676-4cc7-8662-c420ab2bd06d.jpeg)
+# Modelo de clases
+![image](https://user-images.githubusercontent.com/98716277/205744998-3a4d0562-cb9d-40b4-b034-14d04bd55039.png)
+<br>
+[Ejecucion](https://uniandes-my.sharepoint.com/:v:/g/personal/b_gonzalezp_uniandes_edu_co/EVHvV4IDGuRImDZcCiTPGjcBM-MIqgFeDEOdE6dVkSUxSg?e=d1Hea5)
+<br>
+# Postman
+[Cloud.postman_collection entrega 5.zip](https://github.com/gbrandon3/CloudProyecto/files/10157955/Cloud.postman_collection.entrega.5.zip)
+[Documentacion](https://documenter.getpostman.com/view/14785655/2s84DoT3nA)
+# Escenarios
+[escenarios.zip](https://github.com/gbrandon3/CloudProyecto/files/10158168/escenarios.zip)
