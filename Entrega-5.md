@@ -4,7 +4,7 @@
 # Modelo de clases
 ![image](https://user-images.githubusercontent.com/98716277/205744998-3a4d0562-cb9d-40b4-b034-14d04bd55039.png)
 <br>
-[Ejecucion](https://uniandes-my.sharepoint.com/:v:/g/personal/b_gonzalezp_uniandes_edu_co/EVHvV4IDGuRImDZcCiTPGjcBM-MIqgFeDEOdE6dVkSUxSg?e=d1Hea5)
+[Ejecucion](https://uniandes-my.sharepoint.com/:v:/g/personal/b_gonzalezp_uniandes_edu_co/EVHvV4IDGuRImDZcCiTPGjcBM-MIqgFeDEOdE6dVkSUxSg?e=H4pvDC)
 <br>
 # Postman
 [Documentacion](https://documenter.getpostman.com/view/14785655/2s84DoT3nA)                                                                                         
