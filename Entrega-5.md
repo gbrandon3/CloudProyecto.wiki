@@ -4,7 +4,7 @@
 # Modelo de clases
 ![image](https://user-images.githubusercontent.com/98716277/205744998-3a4d0562-cb9d-40b4-b034-14d04bd55039.png)
 <br>
-# Ejecucion y explicacion
+# Ejecucion y explicación
 [Ejecucion](https://uniandes-my.sharepoint.com/:v:/g/personal/b_gonzalezp_uniandes_edu_co/EVHvV4IDGuRImDZcCiTPGjcBM-MIqgFeDEOdE6dVkSUxSg?e=H4pvDC)
 <br>
 # Postman
@@ -15,8 +15,9 @@
 # Escenarios
 [escenarios.zip](https://github.com/gbrandon3/CloudProyecto/files/10158168/escenarios.zip)
 # Consideraciones
-* Se utilizo app engine flexible debido a que necesitabamos instalar la herramienta de conversion por lo que el archivo de yaml del worker para que el runtime sea custom y podamos usar archivo docker.
-* Modificamos la politica de autoescalamiento porque teniamos restriccion en el numero de instanacias activas a la vez y para evitar consumir todo el saldo restante.
+* Se utilizo app engine flexible debido a que necesitamos instalar la herramienta de conversión por lo que el archivo de yaml del worker para que el runtime sea custom y podamos usar archivo docker.
+* Modificamos la política de auto escalamiento porque tenemos restricciones en el numero de instancias activas a la vez y para evitar consumir todo el saldo restante.
 * El sistema usa cloud storage para el almacenamiento de archivos
 * Usa pub/sub para realizar las conversiones
 * Usamos cloudsql para alojar la base de datos
+* Url de la api https://apiconvert-dot-miso-4cloud.wn.r.appspot.com/
