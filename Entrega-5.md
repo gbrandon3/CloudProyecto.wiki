@@ -18,7 +18,7 @@
 # Escenarios
 [escenarios.zip](https://github.com/gbrandon3/CloudProyecto/files/10158168/escenarios.zip)
 # Consideraciones
-* Se utilizo app engine flexible debido a que necesitamos instalar la herramienta de conversión por lo que el archivo de yaml del worker para que el runtime sea custom y podamos usar archivo docker.
+* Se utilizo app engine flexible debido a que necesitamos instalar la herramienta de conversión,el worker tiene un runtime custom y usamos un docker.
 * Modificamos la política de auto escalamiento porque tenemos restricciones en el numero de instancias activas a la vez y para evitar consumir todo el saldo restante.
 * El sistema usa cloud storage para el almacenamiento de archivos
 * Usa pub/sub para realizar las conversiones
